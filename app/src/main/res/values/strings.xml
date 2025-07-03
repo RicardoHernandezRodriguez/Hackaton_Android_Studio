@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Axium</string> <string name="label_giro_empresa">Giro de la Empresa:</string>
+
+    <string-array name="giro_empresa_options">
+        <item>Selecciona un Giro...</item>
+        <item>Alimentos, Bebidas y Agroindustria</item>
+        <item>Artes Gráficas</item>
+        <item>Consultoría y Servicios para la Industria</item>
+        <item>Automotriz y Autopartes</item>
+        <item>Confección y Lavanderías Industriales</item>
+        <item>Construcción, Cerámica y Eléctricos</item>
+        <item>Mármol y Minería</item>
+        <item>Médica</item>
+        <item>Metalmecánica, Talleres y Fundición</item>
+        <item>Muebles</item>
+        <item>Plásticos</item>
+        <item>Verde</item>
+        <item>Tecnologías de Información</item>
+    </string-array>
+</resources>
